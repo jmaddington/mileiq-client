@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------------------
+# Secrets & credentials  — NEVER commit
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.env
+!.env.example
+credentials.json
+.credentials.json
+secrets.*
+*.pem
+*.key
+
+# Packet capture contains LIVE credentials (plaintext password + valid JWTs).
+# Kept on disk as reference only; excluded from git history.
+mileiq-packet-capture/
+
+# ---------------------------------------------------------------------------
+# Internal tooling — not part of the published library (kept local only)
+# ---------------------------------------------------------------------------
+.beads/
+.claude/
+AGENTS.md
+CLAUDE.md
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.egg
+pip-wheel-metadata/
+
+# Test / coverage / type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# Tooling
+.python-version
+.idea/
+.vscode/
+*.swp
+.DS_Store

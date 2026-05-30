@@ -1,0 +1,29 @@
+{
+  "id": "6955b7b09526c96cee7df0ef",
+  "secondId": null,
+  "purpose": {"id": "", "category": 0, "__typename": "DrivePurpose"},
+  "distance": 0,
+  "googleDistance": 3.9327654792254516,
+  "value": 2.73,
+  "parkingFees": 0,
+  "tollFees": 0,
+  "notes": null,
+  "startLocation": {
+    "latitude": 35.85159340398906, "longitude": -84.15505003000666,
+    "name": "Knoxville", "displayName": "Knoxville",
+    "fullAddress": "11719 S Northshore Dr, Knoxville, TN",
+    "isNamed": false, "namedLocationDetails": null, "__typename": "Location"
+  },
+  "startDate": "2025-12-31T23:41:55.096Z",
+  "endLocation": {
+    "latitude": 35.8560892, "longitude": -84.1125571,
+    "name": "Home", "displayName": "Home", "fullAddress": null,
+    "isNamed": true,
+    "namedLocationDetails": {"id": "S2-oMgDoEeav1oXrDtqxhw", "isActive": true, "__typename": "NamedLocationDetails"},
+    "__typename": "Location"
+  },
+  "endDate": "2025-12-31T23:54:24.056Z",
+  "isReported": false,
+  "vehicleId": null,
+  "__typename": "Drive"
+}
